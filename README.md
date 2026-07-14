@@ -49,7 +49,7 @@
 
 <h3 align="center">Connect with me:</h3>
 <p align="center">
-<a href="https://www.linkedin.com/in/[your-linkedin]" target="blank"><img align="center" src="https://github.com/tandpfun/skill-icons/blob/main/icons/LinkedIn.svg" alt="linkedin" height="50" width="50" /></a>
+<a href="https://www.linkedin.com/in/lahiru-de-silva-86b0b1329/" target="blank"><img align="center" src="https://github.com/tandpfun/skill-icons/blob/main/icons/LinkedIn.svg" alt="linkedin" height="50" width="50" /></a>
 <a href="https://github.com/LahiruDS" target="blank"><img align="center" src="https://github.com/tandpfun/skill-icons/blob/main/icons/Github-Light.svg" alt="github" height="50" width="50" /></a>
 </p>
 
